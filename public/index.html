@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anjan Pal | Elite Portfolio</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <h2>Anjan</h2>
+  <div>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#blog">Blog</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+<!-- HERO -->
+<section class="hero">
+  <img src="anjan-pal.jpg" alt="Anjan Pal" class="profile-img">
+
+  <h1>Hello, I'm <span>Anjan Pal</span></h1>
+  <h2 id="typing"></h2>
+  <p>Building intelligent systems with ML & scalable backend solutions</p>
+
+  <div class="social-links">
+    <a href="https://github.com/anjanpal2001" target="_blank">
+      <i class="fab fa-github"></i>
+    </a>
+
+    <a href="mailto:anjan.in.pal2001@gmail.com">
+      <i class="fas fa-envelope"></i>
+    </a>
+  </div>
+
+  <a href="Anjan_PalTesting01.pdf" download class="btn">Download Resume-1</a>
+  <a href="Anjan_Pal_resume_9.pdf" download class="btn">Download Resume-2</a>
+</section>
+
+<!-- ABOUT -->
+<section id="about" data-aos="fade-up">
+  <h2>About Me</h2>
+  <p>I am currently pursuing B.Tech in Computer Science and Engineering and recently completed a research internship at National Institute Of Technology Jamshedpur, where I implemented deep learning models for biomedical image segmentation. I also have hands-on experience with Java projects like Library Management and ATM Simulation, as well as SQL-based systems.</p>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" data-aos="fade-up">
+  <h2>Featured Projects</h2>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Customer Categorizer</h3>
+      <p>End-to-end ML pipeline with deployment</p>
+      <a href="https://github.com/anjanpal2001" target="_blank">GitHub</a>
+    </div>
+   <div class="card">
+      <h3>Image Segmentation</h3>
+      <p>U-Net, Attention ResUNet on biomedical data</p>
+      <a href="https://github.com/anjanpal2001" target="_blank">GitHub</a>
+    </div>
+
+    <div class="card">
+      <h3>ATM Simulation</h3>
+      <p>Java OOP-based system</p>
+      <a href="https://github.com/anjanpal2001" target="_blank">GitHub</a>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG SECTION -->
+<section id="blog" data-aos="fade-up">
+  <h2>Technical Blogs</h2>
+  <div class="card">
+    <h3>Understanding U-Net Architecture</h3>
+    <p>Deep dive into segmentation models</p>
+  </div>
+<section id="contact" data-aos="fade-up">
+  <h2>Contact Me</h2>
+
+  <form id="contactForm">
+    <input type="text" name="name" placeholder="Name" required>
+    <input type="email" name="email" placeholder="Email" required>
+    <textarea name="message" placeholder="Message" required></textarea>
+
+    <button type="submit">Send</button>
+  </form>
+
+  <p id="response"></p>
+</section>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="script.js"></script>
+<script>AOS.init();</script>
+
+</body>
+</html>
